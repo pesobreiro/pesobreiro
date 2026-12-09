@@ -11,7 +11,7 @@ Professor at **IPSantarém** (ESDRM) and **ISLA Santarém**, and researcher at C
 - **Two PhDs**: Computer Science (Universidad de Extremadura, 2023, AI for customer dropout prediction) and Sport Sciences (UTAD, 2016, organisational processes in sport organisations).
 - **30+ years writing software**: from Quick BASIC and COBOL management applications for local companies and associations in the early 1990s, through FoxPro, Access, C#, Java and web automation, to Python, machine learning and AI agents today.
 - **Process improvement**: business process analysis and modelling with BPMN, BPMS and ARIS; trained for BPM certification (ABPMP, 2013); external auditor of quality assurance systems in vocational schools (EQAVET).
-- **Data science training**: Coursera *Data Science: Foundations using R* specialisation, the Microsoft Data Science series on edX, and HKUST *Python and Statistics for Financial Analysis* (2025).
+- **Data science training**: Coursera *Data Science: Foundations using R* specialisation, the Microsoft Data Science series on edX, and HKUST *Python and Statistics for Financial Analysis* (2025); see [Education and training](#education-and-training).
 - **Academic leadership**: head of the Organisational Dynamics research area at CIEQV (2020–2024), deputy coordinator of the Sport Organisations Management degree, coordinator of the Sport Management scientific sub-area and of a professional higher technical course in sport sales at ESDRM.
 
 ---
@@ -66,6 +66,48 @@ Full list on [ORCID](https://orcid.org/0000-0003-3971-3545).
 - **Agent Hub**: a command centre for AI agents running in tmux or headless mode, with session state, costs, per-project knowledge and Notion integration.
 - **Size & Volume ML**: an XGBoost model that predicts the amplitude, not the direction, of short-term moves in crypto markets, with pre-registered hypotheses and the Deflated Sharpe Ratio to control for multiple testing. Running in production.
 - **Stock Picker**: point-in-time screening of US equities from SEC XBRL fundamentals, insider purchases (Form 4) and an empirical return estimator built on 20 years of events.
+
+#### Education and training
+
+**Degrees**
+
+- 2023 · PhD in Computer Science (Tecnologías Informáticas), Universidad de Extremadura. Thesis on artificial intelligence for customer dropout prediction ([TESEO record](https://www.educacion.gob.es/teseo/mostrarRef.do?ref=2393757))
+- 2016 · PhD in Sport Sciences, Universidade de Trás-os-Montes e Alto Douro (UTAD). Thesis on organisational processes in sport organisations
+- 2006 · MSc in Informatics, Universidade Portucalense. Thesis: a system for e-marketplaces in tourism
+- 2001 · Postgraduate degree in Informatics, Universidade Portucalense
+- 1994 · BSc in Management Informatics, ISLA
+
+**Courses and certificates**
+
+<details>
+<summary>Show 20 courses with certificate links</summary>
+
+| Year | Course | Provider | Certificate |
+|---|---|---|---|
+| 2025 | Python and Statistics for Financial Analysis | HKUST (Coursera) | [verify](https://www.coursera.org/account/accomplishments/verify/MZ9QJMJRW78K) |
+| 2025 | Google Prompting Essentials: Start Writing Prompts like a Pro | Google (Coursera) | [verify](https://www.coursera.org/account/accomplishments/verify/WCPH970B2SV0) |
+| 2020 | Data Science: Foundations using R (specialisation) | Johns Hopkins University (Coursera) | [certificate](https://www.coursera.org/account/accomplishments/specialization/certificate/2YZU2S4VWD4V) |
+| 2020 | Reproducible Research | Johns Hopkins University (Coursera) | [certificate](https://www.coursera.org/account/accomplishments/certificate/KEWVCQBXVPA2) |
+| 2020 | Exploratory Data Analysis | Johns Hopkins University (Coursera) | [verify](https://www.coursera.org/account/accomplishments/verify/6W6B4SB9MURR) |
+| 2020 | Statistical Inference | Johns Hopkins University (Coursera) | [certificate](https://www.coursera.org/account/accomplishments/certificate/7E7V6LXYY2MD) |
+| 2020 | Getting and Cleaning Data | Johns Hopkins University (Coursera) | [record](https://www.coursera.org/account/accomplishments/records/SVTWGXYG67A8) |
+| 2020 | R Programming | Johns Hopkins University (Coursera) | [certificate](https://coursera.org/share/b44d7c96bae30189c015df4a7c4beda2) |
+| 2020 | The Data Scientist's Toolbox | Johns Hopkins University (Coursera) | [certificate](https://www.coursera.org/account/accomplishments/certificate/5Q8MU5K389TU) |
+| 2020 | Survival Analysis in R | Udemy | [certificate](https://udemy-certificate.s3.amazonaws.com/pdf/UC-1487d87f-a5a0-4482-971b-eab85783bb17.pdf) |
+| 2017 | DAT210x: Programming with Python for Data Science | Microsoft (edX) | [certificate](https://courses.edx.org/certificates/41b55cfbaa0e4c879337f176dd0362cb) |
+| 2017 | DAT203.2x: Principles of Machine Learning | Microsoft (edX) | [certificate](https://courses.edx.org/certificates/5c36ea23046449b281733aa21a3b6b47) |
+| 2017 | DS101X: Statistical Thinking for Data Science and Analytics | Columbia University (edX) | [certificate](https://courses.edx.org/certificates/95339a5c23f1481085ad7b03e94f83e3) |
+| 2016 | DAT203.1x: Data Science Essentials | Microsoft (edX) | [certificate](https://courses.edx.org/certificates/57cffb30ae7449d7b279ad7f35e1630f) |
+| 2016 | DAT208x: Introduction to Python for Data Science | Microsoft (edX) | [certificate](https://courses.edx.org/certificates/a6a46cbb095248238b2d792a84981fc0) |
+| 2016 | DAT206x: Analyzing and Visualizing Data with Excel | Microsoft (edX) | [certificate](https://courses.edx.org/certificates/9194f7122e174b1898954bdf1a64ffcc) |
+| 2016 | DAT201x: Querying with Transact-SQL | Microsoft (edX) | [certificate](https://courses.edx.org/certificates/e0f74277d0384219b835ad19dc9eb11d) |
+| 2016 | DAT101x: Data Science Orientation | Microsoft (edX) | [certificate](https://courses.edx.org/certificates/ab51621404aa48b48f212a18e3eb060b) |
+| 2016 | FP101x: Introduction to Functional Programming | Delft University of Technology (edX) | [certificate](https://courses.edx.org/certificates/684c03f9e0414ee7985d02e440eac716) |
+| 2013 | Stat2.1x: Introduction to Statistics: Descriptive Statistics | UC Berkeley (edX) | [verify](https://verify.edx.org/cert/7035a09e94c04b40b52357fd1115c0f4) |
+
+Other training without an online certificate: qualitative data analysis with NVivo (2021), ARIS Business Process Analysis Platform (2017), BPM certification training (ABPMP Portugal, 2013) and introduction to econometric models (2013).
+
+</details>
 
 #### Toolstack
 
