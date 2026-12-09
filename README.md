@@ -4,6 +4,16 @@ Professor at **IPSantarém**. I work at the intersection of **data science, mach
 
 ---
 
+#### Currently building: PhiWeaver
+
+**PhiWeaver** (*automation crafted in golden proportion*) is an agentic consulting portal that builds administrative workflows tailored to each organisation, instead of generic templates. It brings BPMN processes, AI agents, RAG-assisted workflow design and ERP integration into one product, without stitching together separate workflow, automation and ERP tools.
+
+- **Odoo 18 integration**: Odoo is the ERP backbone and PhiWeaver adds custom modules on top of it, such as field service with hands-free video tele-assistance (`phiweaver_field_service`) and Portuguese certified invoicing (`phiweaver_at_invoicing`).
+- **Agent teams per organisation**: each client gets a pre-configured team of agents, coordinated and approved by a person from that organisation, with per-entity budgets.
+- **Multi-client framework**: entity isolation, approval lanes and Microsoft Entra ID sign-in.
+
+The code is private for now.
+
 #### Research areas
 
 - **Algorithmic trading research**: autonomous strategy generation with local LLMs, walk-forward validation, honest backtesting, market regime detection (GMM, JEPA), market-neutral crypto portfolios and time-series foundation models.
@@ -21,6 +31,7 @@ Professor at **IPSantarém**. I work at the intersection of **data science, mach
 | [local_llm](https://github.com/pesobreiro/local_llm) | Generic `llama.cpp` server setup with CUDA, tuned for consumer NVIDIA GPUs. |
 | [big_data](https://github.com/pesobreiro/big_data) | PySpark teaching materials for Big Data Processing, with crypto market datasets. |
 | [DropoutAlgorithms](https://github.com/pesobreiro/DropoutAlgorithms) | Common algorithms used to address the dropout problem in different business contexts. |
+| [customer_dropout_membership](https://github.com/pesobreiro/customer_dropout_membership) | Dropout prediction for membership-based organisations. |
 | [SLRDropout](https://github.com/pesobreiro/SLRDropout) | Systematic literature review on dropout prediction. |
 | [survival-analysis](https://github.com/pesobreiro/survival-analysis) | Survival analysis notebooks (non-parametric, semi-parametric and parametric models). |
 
@@ -35,6 +46,7 @@ Professor at **IPSantarém**. I work at the intersection of **data science, mach
 ![R](https://img.shields.io/badge/R-276DC3?logo=r&logoColor=white)
 ![LaTeX](https://img.shields.io/badge/LaTeX-008080?logo=latex&logoColor=white)
 ![llama.cpp](https://img.shields.io/badge/llama.cpp-000000)
+![Odoo](https://img.shields.io/badge/Odoo-714B67?logo=odoo&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 
 ---
