@@ -4,15 +4,15 @@ Professor at **IPSantarém**. I work at the intersection of **data science, mach
 
 ---
 
-#### Currently building: PhiWeaver
+#### Currently building: [PhiWeaver](https://phiweaver.com)
 
-**PhiWeaver** (*automation crafted in golden proportion*) is an agentic consulting portal that builds administrative workflows tailored to each organisation, instead of generic templates. It brings BPMN processes, AI agents, RAG-assisted workflow design and ERP integration into one product, without stitching together separate workflow, automation and ERP tools.
+**[PhiWeaver](https://phiweaver.com)** (*automation crafted in golden proportion*) is an agentic consulting portal that builds administrative workflows tailored to each organisation, instead of generic templates. It brings BPMN processes, AI agents, RAG-assisted workflow design and ERP integration into one product, without stitching together separate workflow, automation and ERP tools.
 
 - **Odoo 18 integration**: Odoo is the ERP backbone and PhiWeaver adds custom modules on top of it, such as field service with hands-free video tele-assistance (`phiweaver_field_service`) and Portuguese certified invoicing (`phiweaver_at_invoicing`).
 - **Agent teams per organisation**: each client gets a pre-configured team of agents, coordinated and approved by a person from that organisation, with per-entity budgets.
 - **Multi-client framework**: entity isolation, approval lanes and Microsoft Entra ID sign-in.
 
-The code is private for now.
+Website: [phiweaver.com](https://phiweaver.com). The code is private for now.
 
 #### Research areas
 
