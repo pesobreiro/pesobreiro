@@ -4,7 +4,15 @@ Professor at **IPSantarém** (ESDRM) and **ISLA Santarém**, and researcher at C
 
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0003--3971--3545-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0000-0003-3971-3545)
 [![CIÊNCIAVITAE](https://img.shields.io/badge/CI%C3%8ANCIAVITAE-BB1F--BE0D--7909-005F9E)](https://www.cienciavitae.pt/portal/BB1F-BE0D-7909)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-sobreiro-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sobreiro)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-sobreiro-0A66C2)](https://www.linkedin.com/in/sobreiro)
+
+#### Background
+
+- **Two PhDs**: Computer Science (Universidad de Extremadura, 2023, AI for customer dropout prediction) and Sport Sciences (UTAD, 2016, organisational processes in sport organisations).
+- **30+ years writing software**: from Quick BASIC and COBOL management applications for local companies and associations in the early 1990s, through FoxPro, Access, C#, Java and web automation, to Python, machine learning and AI agents today.
+- **Process improvement**: business process analysis and modelling with BPMN, BPMS and ARIS; trained for BPM certification (ABPMP, 2013); external auditor of quality assurance systems in vocational schools (EQAVET).
+- **Data science training**: Coursera *Data Science: Foundations using R* specialisation, the Microsoft Data Science series on edX, and HKUST *Python and Statistics for Financial Analysis* (2025).
+- **Academic leadership**: head of the Organisational Dynamics research area at CIEQV (2020–2024), deputy coordinator of the Sport Organisations Management degree, coordinator of the Sport Management scientific sub-area and of a professional higher technical course in sport sales at ESDRM.
 
 ---
 
@@ -59,19 +67,61 @@ Full list on [ORCID](https://orcid.org/0000-0003-3971-3545).
 - **Size & Volume ML**: an XGBoost model that predicts the amplitude, not the direction, of short-term moves in crypto markets, with pre-registered hypotheses and the Deflated Sharpe Ratio to control for multiple testing. Running in production.
 - **Stock Picker**: point-in-time screening of US equities from SEC XBRL fundamentals, insider purchases (Form 4) and an empirical return estimator built on 20 years of events.
 
-#### Tools I use
+#### Toolstack
 
+**Data & ML**
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?logo=r&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?logo=databricks&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white)
 ![XGBoost](https://img.shields.io/badge/XGBoost-189FDD)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)
 ![Optuna](https://img.shields.io/badge/Optuna-2C5BB4)
 ![Apache Spark](https://img.shields.io/badge/Spark-E25A1C?logo=apachespark&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?logo=r&logoColor=white)
-![LaTeX](https://img.shields.io/badge/LaTeX-008080?logo=latex&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?logo=duckdb&logoColor=black)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
+![Quarto](https://img.shields.io/badge/Quarto-39729E?logo=quarto&logoColor=white)
+![JASP](https://img.shields.io/badge/JASP-0077B5)
+
+**AI agents & LLMs**
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?logo=claude&logoColor=white)
+![Kimi](https://img.shields.io/badge/Kimi-000000)
+![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?logo=googlegemini&logoColor=white)
 ![llama.cpp](https://img.shields.io/badge/llama.cpp-000000)
+![LiteLLM](https://img.shields.io/badge/LiteLLM-1E293B)
+![MCP](https://img.shields.io/badge/MCP-000000?logo=modelcontextprotocol&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?logo=n8n&logoColor=white)
+
+**Product & processes (PhiWeaver)**
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?logo=vite&logoColor=white)
+![Hono](https://img.shields.io/badge/Hono-E36002?logo=hono&logoColor=white)
+![tRPC](https://img.shields.io/badge/tRPC-2596BE?logo=trpc&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![Expo](https://img.shields.io/badge/Expo-000020?logo=expo&logoColor=white)
 ![Odoo](https://img.shields.io/badge/Odoo-714B67?logo=odoo&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
+![BPMN 2.0](https://img.shields.io/badge/BPMN_2.0-FF6F00)
+![ARIS](https://img.shields.io/badge/ARIS-00A3E0)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+
+**Writing & teaching**
+![LaTeX](https://img.shields.io/badge/LaTeX-008080?logo=latex&logoColor=white)
+![Pandoc](https://img.shields.io/badge/Pandoc-5A5A5A)
+![Slidev](https://img.shields.io/badge/Slidev-2B90B6)
+![MkDocs](https://img.shields.io/badge/MkDocs-526CFE?logo=materialformkdocs&logoColor=white)
+![Zotero](https://img.shields.io/badge/Zotero-CC2936?logo=zotero&logoColor=white)
+![Notion](https://img.shields.io/badge/Notion-000000?logo=notion&logoColor=white)
+
+**Environment**
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?logo=ubuntu&logoColor=white)
+![Neovim](https://img.shields.io/badge/Neovim-57A143?logo=neovim&logoColor=white)
+![tmux](https://img.shields.io/badge/tmux-1BB91F?logo=tmux&logoColor=white)
+![uv](https://img.shields.io/badge/uv-DE5FE9?logo=uv&logoColor=white)
+![conda](https://img.shields.io/badge/conda-44A833?logo=anaconda&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)
 
 ---
 
