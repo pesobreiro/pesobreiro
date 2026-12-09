@@ -26,7 +26,11 @@ Professor at **IPSantarém** (ESDRM) and **ISLA Santarém**, and researcher at C
 
 Website: [phiweaver.com](https://phiweaver.com). The code is private for now.
 
+**How it runs**: a TypeScript monorepo with a React + Vite back office (Tailwind, Radix UI, TanStack Query), a Hono + tRPC API, PostgreSQL with Drizzle ORM, a BPMN 2.0 engine and editor (bpmn-js, bpmn-engine), visual flow editing with React Flow, an Expo / React Native mobile app and Remotion for marketing videos. Production runs on a **Hetzner** VPS with Docker Compose behind Caddy (automatic TLS): the portal, Odoo 18 instances with custom addons, n8n for automations and a LiteLLM gateway that gives each organisation and user virtual keys with budgets over EU-hosted model providers. Provisioning, Odoo addon deployment and backups (with freshness alerts) are numbered, reviewable shell scripts.
+
 #### Research areas
+
+- **Algorithmic trading in production**: research happens locally; a staging repository is pushed to a **DigitalOcean** droplet, where a git bare repository with a post-receive hook deploys the bots. The bots (XGBoost and JEPA-based models) run in tmux sessions with conda environments, trade across Binance, Bybit, Bitget, Gate.io and MEXC, use circuit breakers, and report through Telegram and an HTML monitoring dashboard.
 
 - **Algorithmic trading research**: autonomous strategy generation with local LLMs, walk-forward validation, honest backtesting, market regime detection (GMM, JEPA), market-neutral crypto portfolios and time-series foundation models.
 - **Local and privacy-preserving AI**: GDPR-compliant LLM deployment on-premises with `llama.cpp` for consulting and higher education.
@@ -135,6 +139,7 @@ Other training without an online certificate: qualitative data analysis with NVi
 [![LiteLLM](https://img.shields.io/badge/LiteLLM-1E293B)](https://www.litellm.ai)
 [![MCP](https://img.shields.io/badge/MCP-000000?logo=modelcontextprotocol&logoColor=white)](https://modelcontextprotocol.io)
 [![n8n](https://img.shields.io/badge/n8n-EA4B71?logo=n8n&logoColor=white)](https://n8n.io)
+[![Mistral AI](https://img.shields.io/badge/Mistral_AI-FA520F?logo=mistralai&logoColor=white)](https://mistral.ai)
 
 **Product & processes (PhiWeaver)**
 [![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)](https://react.dev)
@@ -156,7 +161,14 @@ Other training without an online certificate: qualitative data analysis with NVi
 [![Zotero](https://img.shields.io/badge/Zotero-CC2936?logo=zotero&logoColor=white)](https://www.zotero.org)
 [![Notion](https://img.shields.io/badge/Notion-000000?logo=notion&logoColor=white)](https://www.notion.com)
 
-**Environment**
+**Infrastructure & environment**
+[![Hetzner](https://img.shields.io/badge/Hetzner-D50C2D?logo=hetzner&logoColor=white)](https://www.hetzner.com)
+[![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?logo=digitalocean&logoColor=white)](https://www.digitalocean.com)
+[![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?logo=docker&logoColor=white)](https://docs.docker.com/compose/)
+[![Caddy](https://img.shields.io/badge/Caddy-1F88C0?logo=caddy&logoColor=white)](https://caddyserver.com)
+[![Let's Encrypt](https://img.shields.io/badge/Let's_Encrypt-003A70?logo=letsencrypt&logoColor=white)](https://letsencrypt.org)
+[![Tailscale](https://img.shields.io/badge/Tailscale-242424?logo=tailscale&logoColor=white)](https://tailscale.com)
+[![Telegram](https://img.shields.io/badge/Telegram_bots-26A5E4?logo=telegram&logoColor=white)](https://core.telegram.org/bots)
 [![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?logo=ubuntu&logoColor=white)](https://ubuntu.com)
 [![Neovim](https://img.shields.io/badge/Neovim-57A143?logo=neovim&logoColor=white)](https://neovim.io)
 [![tmux](https://img.shields.io/badge/tmux-1BB91F?logo=tmux&logoColor=white)](https://github.com/tmux/tmux)
