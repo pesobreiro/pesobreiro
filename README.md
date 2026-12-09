@@ -27,6 +27,7 @@ Website: [phiweaver.com](https://phiweaver.com). The code is private for now.
 | Project | Description |
 |---|---|
 | [algo-autoresearch-paper](https://github.com/pesobreiro/algo-autoresearch-paper) | Season-structured validation and governance for autonomous strategy-proposal generation in algorithmic trading. Local Qwen2.5 + Optuna. [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21160587.svg)](https://doi.org/10.5281/zenodo.21160587) |
+| [anita-video](https://github.com/pesobreiro/anita-video) | Turns Slidev lectures into Full HD videos with PT-PT neural narration, a picture-in-picture avatar (static or SadTalker lip-sync), NVENC encoding and synced subtitles. |
 | [llm_local_rgpd](https://github.com/pesobreiro/llm_local_rgpd) | Local AI system compliant with GDPR: 100% on-premises LLM processing for consulting and teaching. |
 | [local_llm](https://github.com/pesobreiro/local_llm) | Generic `llama.cpp` server setup with CUDA, tuned for consumer NVIDIA GPUs. |
 | [big_data](https://github.com/pesobreiro/big_data) | PySpark teaching materials for Big Data Processing, with crypto market datasets. |
