@@ -26,7 +26,7 @@ Professor at **IPSantarém** (ESDRM) and **ISLA Santarém**, and researcher at C
 
 Website: [phiweaver.com](https://phiweaver.com). The code is private for now.
 
-**How it runs**: a TypeScript monorepo with a React + Vite back office (Tailwind, Radix UI, TanStack Query), a Hono + tRPC API, PostgreSQL with Drizzle ORM, a BPMN 2.0 engine and editor (bpmn-js, bpmn-engine), visual flow editing with React Flow, an Expo / React Native mobile app and Remotion for marketing videos. Production runs on a **Hetzner** VPS with Docker Compose behind Caddy (automatic TLS): the portal, Odoo 18 instances with custom addons, n8n for automations and a LiteLLM gateway that gives each organisation and user virtual keys with budgets over EU-hosted model providers. Provisioning, Odoo addon deployment and backups (with freshness alerts) are numbered, reviewable shell scripts.
+**Developed using**: a TypeScript monorepo with a React + Vite back office (Tailwind, Radix UI, TanStack Query), a Hono + tRPC API, PostgreSQL with Drizzle ORM, a BPMN 2.0 engine and editor (bpmn-js, bpmn-engine), visual flow editing with React Flow, an Expo / React Native mobile app and Remotion for marketing videos. Production runs on a **Hetzner** VPS with Docker Compose behind Caddy (automatic TLS): the portal, Odoo 18 instances with custom addons, n8n for automations and a LiteLLM gateway that gives each organisation and user virtual keys with budgets over EU-hosted model providers. Provisioning, Odoo addon deployment and backups (with freshness alerts) are numbered, reviewable shell scripts.
 
 #### Research areas
 
